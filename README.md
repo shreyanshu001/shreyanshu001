@@ -1,86 +1,86 @@
-<!-- Profile README for https://github.com/shreyanshu001 -->
+<!-- Portfolio README for https://github.com/shreyanshu001 -->
 
 <div align="center">
 
 # Shreyanshu Shukla
 
-### Flutter Developer · Mobile App Engineer
+### Flutter Developer | Mobile App Engineer
 
-I build polished, production-minded mobile experiences — from product interfaces and app architecture to backend integrations and real-world device features.
+Building thoughtful mobile products with Flutter — from polished interfaces and app architecture to APIs, real-time workflows and location-aware experiences.
 
-[![GitHub](https://img.shields.io/badge/GitHub-shreyanshu001-181717?style=flat&logo=github)](https://github.com/shreyanshu001)
-[![Flutter](https://img.shields.io/badge/Flutter-Developer-02569B?style=flat&logo=flutter&logoColor=white)](https://flutter.dev/)
-[![Dart](https://img.shields.io/badge/Dart-Language-0175C2?style=flat&logo=dart&logoColor=white)](https://dart.dev/)
+[![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev/)
+[![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)](https://dart.dev/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shreyanshu001)
 
 </div>
 
 ---
 
-## About
+## About Me
 
-I'm a Flutter-focused developer interested in building useful products with thoughtful UI, maintainable architecture and reliable integrations.
+I'm a Flutter-focused mobile developer who enjoys turning product ideas into usable applications. I care about the details that make software feel complete: clear UI, maintainable state management, reliable integrations and a smooth user experience.
 
-- **Primary focus:** Flutter and Dart application development.
-- **Product work:** Mobile interfaces, state management, API integrations, authentication and data-driven features.
-- **Beyond the UI:** Supabase, Firebase, real-time workflows and location-aware experiences.
-- **Currently building:** **WORLDS**, a map-first platform for discovering and creating digital experiences tied to real places.
+- **Focus:** Flutter, Dart and Android application development
+- **Product engineering:** UI architecture, state management, REST APIs and real-time features
+- **Backend integrations:** Firebase, Supabase and PostgreSQL
+- **Exploring:** Location-based experiences, shared AR and mobile product architecture
 
-I enjoy taking a product from an idea to a working application, owning implementation details and improving the experience through iteration.
+---
 
-## Featured Projects
+# My Creations
 
-<table>
-<tr>
-<td width="50%" valign="top">
+A selection of projects I've built or am actively developing.
+
+## 🚀 Independent & Open Projects
 
 ### 🌍 [WORLDS](https://github.com/shreyanshu001/WORLD)
+**A map-first platform for digital experiences in real places.**
 
-**A map-first platform for real-world digital experiences.**
+WORLDS lets creators attach Stories, Puzzles, Art and Experiences to physical locations. People discover them on a map, reach the location and unlock the experience. The project is progressing toward shared, camera-based, location-anchored 3D experiences.
 
-Create and discover Stories, Puzzles, Art and Experiences attached to physical locations. The project is evolving toward shared, camera-based, location-anchored 3D experiences.
+**Built with:** Flutter · Dart · Supabase · PostgreSQL · PostGIS · MapLibre
 
-**Tech:** Flutter · Dart · Supabase · PostgreSQL · PostGIS · MapLibre
-
-</td>
-<td width="50%" valign="top">
+[View source and project documentation →](https://github.com/shreyanshu001/WORLD)
 
 ### 💧 [IoT Water Quality Monitoring](https://github.com/shreyanshu001/IOT-Based-Water-Quality-Monitoring)
+**An IoT system for monitoring water-quality parameters.**
 
-**Connected water-quality monitoring and alerts.**
+An academic project using an ESP32 and sensors to collect pH, turbidity, temperature and dissolved-oxygen readings. Data is sent to Firebase and presented through Flutter and web dashboards.
 
-An academic IoT system that collects pH, turbidity, temperature and dissolved-oxygen readings through an ESP32, sends data to Firebase and presents it through mobile and web dashboards.
+**Built with:** ESP32 · Sensors · Firebase · Flutter
 
-**Tech:** ESP32 · Sensors · Firebase · Flutter
+[Explore the repository →](https://github.com/shreyanshu001/IOT-Based-Water-Quality-Monitoring)
 
-</td>
-</tr>
-</table>
+---
 
-## Professional Experience
+## 💼 Selected Professional Work
 
-### Flutter Developer — Blynk Ads
+These are products I contributed to professionally. Their source code is private, so this section describes the work without exposing internal implementation details.
 
-Worked on an AI-assisted Meta Ads campaign-building application, building the Flutter app and its core user-facing workflows.
+### Blynk Ads — Flutter Application
+An AI-assisted Meta Ads campaign-building product. I owned the Flutter application development, building the mobile experience and its core campaign workflows.
 
-### Flutter Developer — Jesty CRM
+### Jesty CRM — Flutter Application
+A WhatsApp and CRM-focused business application. My work includes mobile chat experiences, team and permission workflows, and communication-related features.
 
-Working on a WhatsApp and CRM-focused mobile application, including chat workflows, team permissions and communication-related features.
+---
 
-*These are selected professional projects; private source code and internal implementation details are not published here.*
+## 🧰 Technical Toolkit
 
-## Technical Skills
-
-| Area | Tools and technologies |
+| Category | Technologies |
 |---|---|
-| Mobile development | Flutter, Dart, Android |
+| Mobile | **Flutter**, **Dart**, Android |
 | State management | Riverpod, BLoC |
-| Architecture & models | Clean architecture concepts, Freezed, JSON serialization |
-| Backend & APIs | REST APIs, Dio, Firebase, Supabase |
-| Data & storage | PostgreSQL, PostGIS, Hive CE |
-| Integrations | Authentication, real-time data, location services, ARCore fundamentals |
-| Workflow | Git, GitHub, debugging, testing |
+| UI & architecture | Responsive UI, reusable components, Clean Architecture concepts |
+| APIs & networking | REST APIs, Dio, JSON serialization |
+| Backend & data | Firebase, Supabase, PostgreSQL, PostGIS |
+| Local storage | Hive CE |
+| Device capabilities | Location services, ARCore fundamentals |
+| Engineering tools | Git, GitHub, debugging, testing |
 
-## GitHub Activity
+---
+
+## 📊 GitHub Activity
 
 <div align="center">
 
@@ -95,8 +95,8 @@ Working on a WhatsApp and CRM-focused mobile application, including chat workflo
 
 <div align="center">
 
-**Interested in building thoughtful mobile products and solving practical engineering problems.**
+### Let's build something useful.
 
-[Explore my repositories →](https://github.com/shreyanshu001?tab=repositories)
+[GitHub Repositories](https://github.com/shreyanshu001?tab=repositories) · [LinkedIn](https://www.linkedin.com/)
 
 </div>
