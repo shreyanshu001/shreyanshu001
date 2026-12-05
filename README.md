@@ -39,7 +39,7 @@ I value understanding how the whole product behaves—not just implementing an i
 
 | Organization | Role | Duration | Work |
 |---|---|---|---|
-| **JestyCRM** | Flutter Developer | Dec 2025 – Present | CRM and WhatsApp product workflows; mobile architecture, integrations, real-time features and production debugging |
+| **JestyCRM** | Flutter Developer | Dec 2025 – Present | CRM and WhatsApp product workflows; mobile architecture, web development, integrations, real-time features and production debugging |
 | **APR Hub** | Flutter Developer Intern | Mar 2026 – Jun 2026 | Worked on **FlairNow**, a business networking and digital-card application |
 | **Paxmeet** | Frontend Lead · Flutter Developer | Aug 2025 – Nov 2025 | Flutter application development, frontend ownership, state management and API integration |
 | **ConciseX** | Flutter Developer Intern | May 2025 – Jul 2025 | Social networking application features including chat, bookings, posts and Firebase Cloud Messaging |
