@@ -23,7 +23,7 @@ I build product experiences across mobile and web, connect them to backend syste
 
 I'm a product-focused software engineer who enjoys working across the layers required to ship a real application: user experience, frontend architecture, API integrations, data flows and AI-enabled capabilities.
 
-My experience is mobile-first, but not mobile-only. Alongside building Flutter applications, I've worked with web frontend technologies and AI-oriented product workflows, including retrieval-augmented generation (RAG), LLM integrations and deterministic execution paths.
+My experience is mobile-first, but not mobile-only. Alongside building Flutter applications, I've worked with web frontend technologies and AI-oriented product workflows, including retrieval-augmented generation (RAG), LLM integrations, multi agent orchestration and deterministic execution paths.
 
 - **Mobile:** Flutter, Dart, Android, Riverpod, BLoC
 - **Web:** React, JavaScript, Tailwind CSS
